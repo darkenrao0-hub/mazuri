@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 190" role="img" aria-labelledby="title">
+  <title id="title">Yote Mazuri Tours Zanzibar</title>
+  <g transform="translate(8 12)">
+    <circle cx="72" cy="72" r="64" fill="none" stroke="#159e9a" stroke-width="7"/>
+    <circle cx="72" cy="72" r="52" fill="none" stroke="#1a7fa0" stroke-width="3"/>
+    <path d="M40 98c14-28 32-46 54-54-7 27-4 45 8 64" fill="#12395b"/>
+    <path d="M44 98c-15-20-28-30-43-35 12 21 27 34 43 45M87 108c13-22 28-35 47-40-12 19-23 34-38 50" fill="#159e9a"/>
+    <path d="M30 112c36 12 78 12 116 0-28 22-82 23-116 0z" fill="#12395b"/>
+    <path d="M15 120c42 16 92 16 132 1" fill="none" stroke="#159e9a" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(155 18)">
+    <text x="0" y="62" fill="#12395b" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="900" letter-spacing="1">YOTE</text>
+    <text x="0" y="118" fill="#12395b" font-family="Arial,Helvetica,sans-serif" font-size="58" font-weight="900" letter-spacing="1">MAZURI</text>
+    <text x="4" y="158" fill="#159e9a" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="800" letter-spacing="16">TOURS</text>
+  </g>
+</svg>

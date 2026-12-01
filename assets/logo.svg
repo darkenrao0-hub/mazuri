@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" role="img" aria-labelledby="title desc">
+  <title id="title">Mazuri Tours logo</title>
+  <desc id="desc">A green circular travel emblem with a dhow, sun and palm</desc>
+  <circle cx="110" cy="110" r="104" fill="#173d2d"/>
+  <circle cx="110" cy="110" r="94" fill="none" stroke="#d8ef78" stroke-width="2"/>
+  <circle cx="148" cy="63" r="17" fill="#d8ef78"/>
+  <path d="M42 144c24-14 48-14 72 0 24-14 48-14 64 0v8H42z" fill="#f4f0e6"/>
+  <path d="M58 152c19 9 85 9 106 0-15 20-91 21-106 0z" fill="#d8ef78"/>
+  <path d="M104 68v78" fill="none" stroke="#f4f0e6" stroke-width="5" stroke-linecap="round"/>
+  <path d="M108 73c23 9 34 24 34 43-16-5-27-15-34-43z" fill="#f4f0e6"/>
+  <path d="M99 86c-17 8-27 19-29 34 12-3 22-12 29-34z" fill="#d8ef78"/>
+  <path d="M61 136c-3-28 6-48 27-63-3 23-12 44-27 63z" fill="#f4f0e6"/>
+  <path d="M75 123c-17-7-27-19-31-35 16 5 27 16 31 35z" fill="#d8ef78"/>
+  <path d="M47 141c29 7 82 7 122 0" fill="none" stroke="#173d2d" stroke-width="3"/>
+  <path d="M36 162c34 13 113 13 148 0" fill="none" stroke="#f4f0e6" stroke-width="4" stroke-linecap="round"/>
+</svg>
