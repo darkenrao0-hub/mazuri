@@ -136,6 +136,7 @@ html,body{width:100%;max-width:100%;overflow-x:hidden}body{position:relative}.he
 :root{--purple:#5b2d8f;--purple-dark:#32185c;--purple-deep:#24103f;--orchid:#8d5ac7;--turquoise:#159e9a;--navy:#12395b}
 body{background:#fbf9fd}
 .header{background:rgba(251,249,253,.96);border-bottom:1px solid rgba(91,45,143,.12)}
+.header,.header.inner-header{position:fixed;top:0;z-index:20}
 .nav a.active:after,.nav a[aria-current="page"]:after{background:var(--purple)}
 .eyebrow span{background:var(--orchid)}
 .hero-shade{background:linear-gradient(90deg,rgba(50,24,92,.88) 0%,rgba(91,45,143,.52) 48%,rgba(36,16,63,.10) 78%),linear-gradient(0deg,rgba(36,16,63,.44),transparent 58%)}

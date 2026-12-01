@@ -177,7 +177,7 @@ const heroHeadings = document.querySelectorAll(
   '.hero-content h1, .page-hero h1, .contact-page-hero h1, .detail-copy h1'
 );
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-const typingSpeed = 90;
+const typingSpeed = 160;
 
 if (!reduceMotion) {
   heroHeadings.forEach(heading => {
