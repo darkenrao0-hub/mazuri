@@ -172,3 +172,32 @@ document.addEventListener('click', event => {
     if (active) link.setAttribute('aria-current', 'page');
   });
 })();
+
+const heroHeadings = document.querySelectorAll(
+  '.hero-content h1, .page-hero h1, .contact-page-hero h1, .detail-copy h1'
+);
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const typingSpeed = 90;
+
+if (!reduceMotion) {
+  heroHeadings.forEach(heading => {
+    let charIndex = 0;
+    const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
+    const textNodes = [];
+
+    while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+    textNodes.forEach(textNode => {
+      const fragment = document.createDocumentFragment();
+      Array.from(textNode.textContent).forEach(character => {
+        const char = document.createElement('span');
+        char.className = 'typing-char';
+        char.style.setProperty('--typing-delay', `${charIndex * typingSpeed}ms`);
+        char.textContent = character;
+        fragment.append(char);
+        charIndex += 1;
+      });
+      textNode.replaceWith(fragment);
+    });
+  });
+}
